@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import { Geist, Geist_Mono } from "next/font/google"
 
 import "./globals.css"
+import { Analytics } from "@/components/layout/analytics"
 import { NavDock } from "@/components/layout/nav-dock"
 import { PageTransition } from "@/components/layout/page-transition"
 import { Wordmark } from "@/components/layout/wordmark"
@@ -73,6 +74,7 @@ export default function RootLayout({
             <PageTransition>{children}</PageTransition>
           </main>
           <NavDock />
+          <Analytics />
         </ThemeProvider>
       </body>
     </html>
